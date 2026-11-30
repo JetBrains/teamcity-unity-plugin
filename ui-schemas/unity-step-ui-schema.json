@@ -26,7 +26,7 @@
       "label": "Execute method",
       "scope": "#/properties/execute-method",
       "options": {
-        "description": "Specify a static method reference to execute after the project is loaded. The class should be located in an [Editor](https://docs.unity3d.com/Manual/SpecialFolders.html#Editor) folder."
+        "description": "Specify a static method reference to execute after the project is loaded.\\\nThe class should be located in an [Editor](https://docs.unity3d.com/Manual/SpecialFolders.html#Editor) folder."
       }
     },
     {
@@ -55,7 +55,7 @@
       "scope": "#/properties/player-path",
       "options": {
         "onlyDirectories": false,
-        "description": "Specify the output path for the player binary. When Build Profile is set, this path is passed to -build instead of -buildPlayer."
+        "description": "Specify the output path for the player binary. When Build Profile is set, this path is passed to `-build` instead of `-buildPlayer`."
       },
       "rule": {
         "effect": "SHOW",
@@ -132,7 +132,7 @@
           "label": "Build profile",
           "scope": "#/properties/build-profile",
           "options": {
-            "description": "Specify the project-relative path to a Unity Build Profile asset (e.g. Assets/Settings/Build Profiles/Android-Release.asset). When set, -activeBuildProfile is used instead of -buildTarget. Accepts TeamCity parameter references (e.g. %unity.build.profile%). Requires Unity 6 (6000.x) or later."
+            "description": "Specify the project-relative path to a Unity Build Profile asset (e.g. `Assets/Settings/Build Profiles/Android-Release.asset`).\\\nWhen set, `-activeBuildProfile` is used instead of `-buildTarget`. Accepts TeamCity parameter references (e.g. `%unity.build.profile%`).\\\n**Requires Unity 6 (6000.x) or later.**"
           }
         },
         {
