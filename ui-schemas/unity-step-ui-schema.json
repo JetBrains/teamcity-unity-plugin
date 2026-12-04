@@ -8,6 +8,7 @@
       "label": "Working directory",
       "scope": "#/properties/working-dir",
       "options": {
+        "pathType": "directories",
         "placeholder": "repository root",
         "description": "Optional, set if differs from the checkout directory. [Learn more](https://www.jetbrains.com/help/teamcity/?Build+Working+Directory)."
       }
@@ -17,7 +18,7 @@
       "label": "Project path",
       "scope": "#/properties/project",
       "options": {
-        "onlyDirectories": true,
+        "pathType": "directories",
         "description": "Specify the path to the target project. If unspecified, the working directory will be used."
       }
     },
@@ -54,7 +55,7 @@
       "label": "Player output path",
       "scope": "#/properties/player-path",
       "options": {
-        "onlyDirectories": false,
+        "pathType": "files",
         "description": "Specify the output path for the player binary. When Build Profile is set, this path is passed to `-build` instead of `-buildPlayer`."
       },
       "rule": {
